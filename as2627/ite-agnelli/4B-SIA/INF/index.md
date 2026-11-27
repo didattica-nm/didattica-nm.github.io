@@ -18,8 +18,10 @@ Materiale condiviso & attività
 ---
 
 ### UD: "Introduzione al Web"
-- [[Dispense] Introduzione al Web — HTML, CSS & JavaScript](https://didattica-nm.github.io/web-standards-intro/#/)
 
+- [[Dispense] Introduzione al Web — HTML, CSS & JavaScript](https://didattica-nm.github.io/web-standards-intro/#/)
+- [[Attività laboratoriale #01] Introduzione ad HTML](UD/web-standards/e01-HTML.md)
+ 
 Registro delle lezioni
 ---
 

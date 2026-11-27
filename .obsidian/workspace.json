@@ -4,193 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "5048716665453fad",
+        "id": "49eb95db0da05c4c",
         "type": "tabs",
         "children": [
           {
-            "id": "2da9c827829c1f99",
+            "id": "729ccf63a2d7abf4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "as2526/3M-Pascal/index.md",
+                "file": "as2627/ite-agnelli/4B-SIA/INF/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "index"
-            }
-          },
-          {
-            "id": "7223038d7c3a0962",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "as2526/3M-Pascal/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "70fd6b05dbdb8754",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "navigation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "navigation"
-            }
-          },
-          {
-            "id": "9117741db3326bc2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "navigation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "navigation"
-            }
-          },
-          {
-            "id": "0110c8a82c954e34",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "27cd68ce086b2f45",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "as2627/itt-pascal/5F/SR/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "3b492e523fef8454",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "navigation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "navigation"
-            }
-          },
-          {
-            "id": "2b0e62a898d89ca6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "e4c7b28f92c63e72",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "as2627/itt-pascal/5L/TPSIT/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "2f694cf5f2d3a343",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "as2627/itt-pascal/5L/TPSIT/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "37df9787e0f93bd4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "6ba518fdac9d5c99",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "aceffd749cb0a357",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "blog/universe-answer.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "universe-answer"
             }
           }
-        ],
-        "currentTab": 12
+        ]
       }
     ],
     "direction": "vertical"
@@ -365,12 +196,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "aceffd749cb0a357",
+  "active": "729ccf63a2d7abf4",
   "lastOpenFiles": [
+    "as2627/ite-agnelli/4B-SIA/INF/UD/web-standards/e01-HTML.md",
+    "as2627/ite-agnelli/4B-SIA/INF/index.md",
+    "as2627/itt-pascal/5E/INF/index.md",
+    "as2627/ite-agnelli/4B-SIA/INF/UD/web-standards",
+    "as2627/ite-agnelli/4B-SIA/INF/UD",
+    "as2526/3M-Pascal/index.md",
+    "navigation.md",
     "index.md",
+    "as2627/itt-pascal/5F/SR/index.md",
+    "as2627/itt-pascal/5L/TPSIT/index.md",
     "blog/universe-answer.md",
     "as2627/ite-agnelli/3B-SIA/INF+EA/index.md",
-    "as2627/ite-agnelli/4B-SIA/INF/index.md",
     "as2627/itt-pascal/4E/SR/index.md",
     "as2627/ite-agnelli/4B-SIA/INF",
     "utils/templates/class.md",
@@ -380,18 +219,12 @@
     "as2627/ite-agnelli/3B-SIA",
     "as2627/ite-agnelli",
     "as2627/itt-pascal/5I/GPOI/index.md",
-    "as2627/itt-pascal/5L/TPSIT/index.md",
     "as2627/itt-pascal/5L/TPSIT/UD/oop/esercizi-intermedi.md",
     "as2627/itt-pascal/5L/TPSIT/UD/oop/esercizi-facili.md",
-    "as2627/itt-pascal/5F/SR/index.md",
     "didattica-nm.github.io/oop-in-csharp.md",
     "didattica-nm.github.io",
     "as2627/itt-pascal/5L/TPSIT/UD/oop",
     "as2627/itt-pascal/5L/TPSIT/UD",
-    "navigation.md",
-    "as2627/itt-pascal/5L/TPSIT",
-    "as2627/itt-pascal/5L",
-    "as2627/itt-pascal/5E/INF/index.md",
     "as2627/itt-pascal/5E/GPOI/index.md",
     "as2627/itt-pascal/5E/TPSIT/index.md",
     "as2627/itt-pascal/5E/INF/UD/progettazione-db/esame2025.md",
@@ -400,9 +233,6 @@
     "as2627/itt-pascal/5F/SR/UD/crittografia/dotnet-cli.md",
     "as2627/itt-pascal/5F/SR/UD/crittografia/matrix-cipher.md",
     "as2627/itt-pascal/5F/SR/UD/crittografia/project-design.md",
-    "as2526/3M-Pascal/index.md",
-    "as2526/4F-Pascal/index.md",
-    "as2526/3M-Pascal/UD/huffman/build-huffman-tree.md",
     "assets/imgs/favicon.png",
     "assets/favicon.png",
     "assets/imgs/hamburger.png",
