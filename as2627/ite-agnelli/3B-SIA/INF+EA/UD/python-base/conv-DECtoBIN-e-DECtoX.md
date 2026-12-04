@@ -18,15 +18,15 @@ Per esempio: prendiamo il numero 14 in base 10.
 	2. 14 // 2 = 7  
 		- _7 è maggiore di 0? Sì_, _continuo a dividere_ 
 - *Iterazione 2*: 
-	1. 7 % 2 = 1  
+	1. 7 % 2 = **1**  
 	2. 7 // 2 = 3  
 		- _3 è maggiore di 0? Sì,_ _continuo a dividere_
 - *Iterazione 3*: 
-	1. 3 % 2 = 1 
+	1. 3 % 2 = **1** 
 	2. 3 // 2 = 1 
 		- _1 è maggiore di 0? Sì, continuo a dividere_
 - *Iterazione 4*: 
-	1. 1 % 2 = 1 
+	1. 1 % 2 = **1** 
 	2. 1 // 2 = 0 
 		- _0 è maggiore di 0?_ **No, mi fermo** 
 
