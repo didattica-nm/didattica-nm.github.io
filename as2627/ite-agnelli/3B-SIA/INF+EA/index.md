@@ -19,6 +19,7 @@ Materiale condiviso & attività
 
 ### UD: "Programmazione in Python"
 
+- [[Attività laboratoriale #01] Convertitore DECtoBIN e DECtoX](UD/python-base/conv-DECtoBIN-e-DECtoX.md)
 
 Registro delle lezioni
 ---
