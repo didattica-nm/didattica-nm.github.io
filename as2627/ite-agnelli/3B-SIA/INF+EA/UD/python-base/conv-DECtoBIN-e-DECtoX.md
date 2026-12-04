@@ -13,7 +13,7 @@
 
 Per esempio: prendiamo il numero 14 in base 10.
 
-- Iterazione 1: 14 % 2 = **0** 
+- Iterazione 1: 14 % 2 = 0 
 	- 14 // 2 = 7 -- _7 è maggiore di 0? Sì_, _continuo a dividere_ 
 - Iterazione 2: 7 % 2 = **1**  
 	- 7 // 2 = 3 -- _3 è maggiore di 0? Sì,_ _continuo a dividere_
@@ -22,7 +22,7 @@ Per esempio: prendiamo il numero 14 in base 10.
 - Iterazione 4: 1 % 2 = **1** 
 	- 1 // 2 = 0 -- _0 è maggiore di 0?_ **No,** **mi fermo 
 
-**Leggendo i resti al contrario, ottengo che **14** _base 10_ = **1110** _in base_ 2  
+**Leggendo i resti al contrario, ottengo che  14 _base 10_ = 1110 _in base_ 2**  
 
 ### 02. Conversione DECtoX
 
@@ -30,6 +30,11 @@ Il ragionamento precedente (_algoritmo delle divisioni successive_) può essere 
 
 Note: **Non dovremo più dividere per 2, ma dividere per la base in cui vogliamo effettuare la conversione**. 
 
-A differenza della base 2, in base 8 abbiamo 8 cifre disponibili (da 0 a 7). Cosa succede in base 16, dove abbiamo 16 cifre disponibili? Se noi conosciamo soltanto 10 cifre, quale simbolo possiamo utilizzare per rappresentare le cifre mancanti? La risposta a questa domanda sta nell'alfabeto: dopo 0-9 si utilizza **A** per codificare **10**, **B** per codificare **11**, **C** per codificare **12**, ..., **F** per codificare **15**.   
+A differenza della base 2, in base 8 abbiamo 8 cifre disponibili (da 0 a 7). Cosa succede in base 16, dove abbiamo 16 cifre disponibili? Se noi conosciamo soltanto 10 cifre, quale simbolo possiamo utilizzare per rappresentare le cifre mancanti? La risposta a questa domanda sta nell'alfabeto: dopo 0-9 si utilizza 
+- **A** per codificare **10**, 
+- **B** per codificare **11**, 
+- **C** per codificare **12**, 
+- ..., 
+- **F** per codificare **15**.   
 
 Per esempio, il numero "F" corrisponde a "15" in base 10, e se faccio + 1 ottengo il numero 10 in base 16 che corrisponde a 16 in base 10.
