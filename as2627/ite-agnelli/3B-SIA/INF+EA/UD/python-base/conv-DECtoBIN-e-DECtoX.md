@@ -5,7 +5,7 @@
 - **Parte #01**: Realizzare un programma Python che prenda in input un numero decimale e ne restituisca la sua rappresentazione binaria.
 - **Parte #02**: Realizzare un **_nuovo_ programma Python** che estenda quanto realizzato per la _parte \#01_ ad altre basi di output: deve essere possibile convertire lo stesso numero anche in base 8 (ottale, OCT) e in base 16 (esadecimale, HEX).
 
-## _Qualche richiamo teorico_
+## Qualche richiamo teorico
 
 ### 01. Conversione DECtoBIN
 
