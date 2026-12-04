@@ -70,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "nickolausen",
+                "query": "tag:#01_",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -91,7 +91,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -211,7 +212,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "056067141a515a52",
+  "active": "fb643321b2b735f5",
   "lastOpenFiles": [
     "as2627/ite-agnelli/3B-SIA/INF+EA/index.md",
     "as2627/ite-agnelli/3B-SIA/INF+EA/UD/python-base/conv-DECtoBIN-e-DECtoX.md",
