@@ -20,7 +20,7 @@ Per esempio: prendiamo il numero 14 in base 10.
 - Iterazione 3: 3 % 2 = **1** 
 	- 3 // 2 = 1 -- _1 è maggiore di 0? Sì, continuo a dividere_
 - Iterazione 4: 1 % 2 = **1** 
-	- 1 // 2 = 0 -- _0 è maggiore di 0?_ **No,** **mi fermo 
+	- 1 // 2 = 0 -- _0 è maggiore di 0?_ **No, mi fermo** 
 
 **Leggendo i resti al contrario, ottengo che  14 _base 10_ = 1110 _in base_ 2**  
 
