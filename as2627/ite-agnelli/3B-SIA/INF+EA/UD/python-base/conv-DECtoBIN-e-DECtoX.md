@@ -2,7 +2,7 @@
 
 ## Consegna
 
-- **Parte #01**: Realizzare un programma Python che prenda in input un numero decimale e ne restituisca la sua rappresentazione binaria**.**
+- **Parte #01**: Realizzare un programma Python che prenda in input un numero decimale e ne restituisca la sua rappresentazione binaria.
 - **Parte #02**: Realizzare un **_nuovo_ programma Python** che estenda quanto realizzato per la _parte 01_ ad altre basi di output: deve essere possibile convertire lo stesso numero anche in base 8 (ottale, OCT) e in base 16 (esadecimale, HEX).
 
 ## _Qualche richiamo teorico_
@@ -12,10 +12,15 @@
 È possibile passare da base 10 (_10 cifre disponibili, 0-9_) alla base 2 (_2 cifre disponibili, 0-1_) mediante l'algoritmo delle **divisioni successive**: preso un numero, lo divido per 2 finché questo non diventa 0. Ad ogni divisione memorizzo il resto ottenuto (che può valere soltanto 0 o 1), e quando ho finito di dividere ottengo il numero convertito leggendo la sequenza di resti in ordine inverso.  
 
 Per esempio: prendiamo il numero 14 in base 10.
-- 14 % 2 = **0** --> 14 // 2 = 7 -- _7 è maggiore di 0? Sì_, _continuo a dividere_ 
-- 7 % 2 = **1** --> 7 // 2 = 3 -- _3 è maggiore di 0? Sì,_ _continuo a dividere_
-- 3 % 2 = **1** --> 3 // 2 = 1 -- _1 è maggiore di 0? Sì, continuo a dividere_
-- 1 % 2 = **1** --> 1 // 2 = 0 -- _0 è maggiore di 0?_ **No,** **mi fermo 
+
+- Iterazione 1: 14 % 2 = **0** 
+	- 14 // 2 = 7 -- _7 è maggiore di 0? Sì_, _continuo a dividere_ 
+- Iterazione 2: 7 % 2 = **1**  
+	- 7 // 2 = 3 -- _3 è maggiore di 0? Sì,_ _continuo a dividere_
+- Iterazione 3: 3 % 2 = **1** 
+	- 3 // 2 = 1 -- _1 è maggiore di 0? Sì, continuo a dividere_
+- Iterazione 4: 1 % 2 = **1** 
+	- 1 // 2 = 0 -- _0 è maggiore di 0?_ **No,** **mi fermo 
 
 **Leggendo i resti al contrario, ottengo che **14** _base 10_ = **1110** _in base_ 2  
 
