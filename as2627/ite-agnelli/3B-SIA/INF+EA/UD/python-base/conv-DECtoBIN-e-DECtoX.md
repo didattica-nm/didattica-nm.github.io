@@ -28,7 +28,7 @@ Per esempio: prendiamo il numero 14 in base 10.
 
 Il ragionamento precedente (_algoritmo delle divisioni successive_) può essere esteso a qualunque base, compresa base 8 e base 16. 
 
-> Note: **Non dovremo più dividere per 2, ma dividere per la base in cui vogliamo effettuare la conversione**. 
+Note: **Non dovremo più dividere per 2, ma dividere per la base in cui vogliamo effettuare la conversione**. 
 
 A differenza della base 2, in base 8 abbiamo 8 cifre disponibili (da 0 a 7). Cosa succede in base 16, dove abbiamo 16 cifre disponibili? Se noi conosciamo soltanto 10 cifre, quale simbolo possiamo utilizzare per rappresentare le cifre mancanti? La risposta a questa domanda sta nell'alfabeto: dopo 0-9 si utilizza **A** per codificare **10**, **B** per codificare **11**, **C** per codificare **12**, ..., **F** per codificare **15**.   
 
