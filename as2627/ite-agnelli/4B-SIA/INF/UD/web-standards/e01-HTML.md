@@ -1,31 +1,37 @@
 # Esercizi introduttivi di HTML
-### 1. Pagina "Chi sono - il mio curriculum vitae"
+### 01. Pagina "Chi sono - il mio curriculum vitae"
 
 - **Obiettivo:** prendere confidenza con la gerarchia dei titoli e la formattazione del testo.
 - **Consegna:** La pagina, di nome `chi-sono.html`, deve contenere queste **6 macrosezioni**, ciascuna in un proprio `section`, nell'ordine indicato:
-	1.  Intestazione
-		- Immagine del profilo, con l'attributo `alt`
-		- Nome e cognome del personaggio (è l'unico `h1` della pagina)
-		- Contatti inventati: città, email, telefono
-		- Almeno due collegamenti (per esempio sito personale e GitHub)
-	 2. Su di me
-		- Titolo della sezione
-		- Un paragrafo di presentazione di 2 o 3 frasi
-	3. Istruzione e formazione
-		- Titolo della sezione
-		- **Due percorsi di studio**, ciascuno in un `article` con: periodo, titolo di studio, nome della scuola o università, breve descrizione degli argomenti
-	 4. Esperienze lavorative
-		- Titolo della sezione
-		- **Due esperienze**, ciascuna in un `article` con: nome dell'azienda, periodo, ruolo, breve descrizione
-	 5. Progetti
-		- Titolo della sezione
-		- **Due progetti**, ciascuno in un `article` con: data, nome, descrizione e un collegamento
-	 6. Competenze linguistiche
-		- Titolo della sezione
-		- Un `article` per la lingua madre
-		- Un `article` per una lingua straniera, con il livello (da A1 a C2) di ascolto, lettura, scrittura e parlato
+#### 01.1  Intestazione
+
+- Immagine del profilo, con l'attributo `alt`
+- Nome e cognome del personaggio (è l'unico `h1` della pagina)
+- Contatti inventati: città, email, telefono
+- Almeno due collegamenti (per esempio sito personale e GitHub)
+#### 01.2 Su di me
+
+- Titolo della sezione
+- Un paragrafo di presentazione di 2 o 3 frasi
+#### 01.3 Istruzione e formazione
+
+- Titolo della sezione
+- **Due percorsi di studio**, ciascuno in un `article` con: periodo, titolo di studio, nome della scuola o università, breve descrizione degli argomenti
+#### 01.4 Esperienze lavorative
+
+- Titolo della sezione
+- **Due esperienze**, ciascuna in un `article` con: nome dell'azienda, periodo, ruolo, breve descrizione
+#### 01.5 Progetti
+
+- Titolo della sezione
+- **Due progetti**, ciascuno in un `article` con: data, nome, descrizione e un collegamento
+#### 01.6 Competenze linguistiche
+
+- Titolo della sezione
+- Un `article` per la lingua madre
+- Un `article` per una lingua straniera, con il livello (da A1 a C2) di ascolto, lettura, scrittura e parlato
  
-## Schema della pagina
+#### Schema della pagina
  
 ```text
 body
@@ -45,7 +51,7 @@ body
     └── article  → lingua straniera
 ```
 
-### 2. La tua ricetta preferita
+### 02. La tua ricetta preferita
 
 - **Obiettivo:** padroneggiare le liste puntate, numerate e annidate.
 - **Consegna:** crea `ricetta.html` con:
@@ -53,7 +59,7 @@ body
     - Una sezione **Ingredienti** realizzata con una lista non ordinata (`<ul>`). _Sfida extra:_ prova a inserire una sotto-lista annidata (es. ingredienti per la base e ingredienti per il condimento).
     - Una sezione **Procedimento** realizzata con una lista ordinata (`<ol>`), dove l'ordine dei passaggi è fondamentale.
         
-### 3. Recensione con fonti
+### 03. Recensione con fonti
 
 - **Obiettivo:** collegare risorse esterne e strutturare un piccolo articolo.
 - **Consegna:** scrivi una breve recensione di un film, un libro o un videogioco (`recensione.html`) includendo:
@@ -61,7 +67,7 @@ body
     - Una frase celebre tratta dall'opera racchiusa nel tag `<blockquote>`.
     - Una lista finale di 3 link esterni (`<a>` con attributo `href`) verso pagine di approfondimento (es. Wikipedia o IMDb), facendo in modo che si aprano in una nuova scheda.
         
-### 4. Mini-enciclopedia illustrata
+### 04. Mini-enciclopedia illustrata
 
 - **Obiettivo:** gestire le immagini, gli attributi obbligatori e i link cliccabili.
 - **Consegna:** crea una pagina dedicata a 3 luoghi che vorresti visitare (o 3 animali/piatti) usando:
@@ -69,7 +75,7 @@ body
     - Un breve paragrafo descrittivo sotto ogni foto.
     - _Sfida extra:_ rendi almeno una delle immagini cliccabile inserendo il tag `<img>` all'interno di un tag `<a>`.
         
-### 5. Mini-sito multipagina
+### 05. Mini-sito multipagina
 
 - **Obiettivo:** collegare più file HTML tra loro e usare i link interni alla pagina (ancore).
 - **Consegna:** unisci gli esercizi precedenti in una stessa cartella e crea una homepage `index.html`:
