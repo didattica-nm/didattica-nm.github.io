@@ -2,7 +2,7 @@
 ### 1. Pagina "Chi sono - il mio curriculum vitae"
 
 - **Obiettivo:** prendere confidenza con la gerarchia dei titoli e la formattazione del testo.
-- **Consegna:** La pagina, di nome `index.html`, deve contenere queste **6 macrosezioni**, ciascuna in un proprio `section`, nell'ordine indicato:
+- **Consegna:** La pagina, di nome `chi-sono.html`, deve contenere queste **6 macrosezioni**, ciascuna in un proprio `section`, nell'ordine indicato:
 	1.  Intestazione
 		- Immagine del profilo, con l'attributo `alt`
 		- Nome e cognome del personaggio (è l'unico `h1` della pagina)
