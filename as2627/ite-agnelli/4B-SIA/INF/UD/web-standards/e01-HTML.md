@@ -6,7 +6,7 @@
 #### 01.1  Intestazione
 
 - Immagine del profilo, con l'attributo `alt`
-- Nome e cognome del personaggio (è l'unico `h1` della pagina)
+- Nome e cognome (è l'unico `h1` della pagina)
 - Contatti inventati: città, email, telefono
 - Almeno due collegamenti (per esempio sito personale e GitHub)
 #### 01.2 Su di me
