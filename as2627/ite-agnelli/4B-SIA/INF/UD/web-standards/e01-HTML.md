@@ -1,14 +1,50 @@
 # Esercizi introduttivi di HTML
-### 1. Pagina "Chi sono"
+### 1. Pagina "Chi sono - il mio curriculum vitae"
 
 - **Obiettivo:** prendere confidenza con la gerarchia dei titoli e la formattazione del testo.
-- **Consegna:** crea un file `chi-sono.html` con:
-    - Un titolo principale `<h1>` con il tuo nome. 
-    - Un paragrafo introduttivo usando `<strong>` per evidenziare parole chiave ed `<em>` per dare enfasi.
-    - Una linea orizzontale `<hr>` per separare le sezioni
-    - Due sottotitoli `<h2>` (es. _La mia città_ e _Perché sto imparando l'HTML_) ciascuno con almeno due paragrafi `<p>`.
-    - Una breve poesia o un indirizzo alla fine usando `<br>` per andare a capo senza cambiare paragrafo.
-        
+- **Consegna:** La pagina, di nome `index.html`, deve contenere queste **6 macrosezioni**, ciascuna in un proprio `section`, nell'ordine indicato:
+	1.  Intestazione
+		- Immagine del profilo, con l'attributo `alt`
+		- Nome e cognome del personaggio (è l'unico `h1` della pagina)
+		- Contatti inventati: città, email, telefono
+		- Almeno due collegamenti (per esempio sito personale e GitHub)
+	 2. Su di me
+		- Titolo della sezione
+		- Un paragrafo di presentazione di 2 o 3 frasi
+	3. Istruzione e formazione
+		- Titolo della sezione
+		- **Due percorsi di studio**, ciascuno in un `article` con: periodo, titolo di studio, nome della scuola o università, breve descrizione degli argomenti
+	 4. Esperienze lavorative
+		- Titolo della sezione
+		- **Due esperienze**, ciascuna in un `article` con: nome dell'azienda, periodo, ruolo, breve descrizione
+	 5. Progetti
+		- Titolo della sezione
+		- **Due progetti**, ciascuno in un `article` con: data, nome, descrizione e un collegamento
+	 6. Competenze linguistiche
+		- Titolo della sezione
+		- Un `article` per la lingua madre
+		- Un `article` per una lingua straniera, con il livello (da A1 a C2) di ascolto, lettura, scrittura e parlato
+ 
+## Schema della pagina
+ 
+```text
+body
+├── section      → Intestazione
+├── section      → Su di me
+├── section      → Istruzione e formazione
+│   ├── article  → percorso 1
+│   └── article  → percorso 2
+├── section      → Esperienze lavorative
+│   ├── article  → esperienza 1
+│   └── article  → esperienza 2
+├── section      → Progetti
+│   ├── article  → progetto 1
+│   └── article  → progetto 2
+└── section      → Competenze linguistiche
+    ├── article  → lingua madre
+    └── article  → lingua straniera
+```
+
 ### 2. La tua ricetta preferita
 
 - **Obiettivo:** padroneggiare le liste puntate, numerate e annidate.

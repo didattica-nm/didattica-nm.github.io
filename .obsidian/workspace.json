@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "as2627/ite-agnelli/3B-SIA/INF+EA/UD/python-base/conv-DECtoBIN-e-DECtoX.md",
+                "file": "as2627/ite-agnelli/4B-SIA/INF/UD/web-standards/e01-HTML.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "conv-DECtoBIN-e-DECtoX"
+              "title": "e01-HTML"
             }
           }
         ]
@@ -198,10 +198,10 @@
   },
   "active": "729ccf63a2d7abf4",
   "lastOpenFiles": [
+    "as2627/ite-agnelli/3B-SIA/INF+EA/UD/python-base/conv-DECtoBIN-e-DECtoX.md",
     "as2526/3M-Pascal/UD/huffman/huffman-encode.md",
     "as2526/3M-Pascal/UD/huffman/huffman-tree-traversal.md",
     "as2526/3M-Pascal/index.md",
-    "as2627/ite-agnelli/3B-SIA/INF+EA/UD/python-base/conv-DECtoBIN-e-DECtoX.md",
     "as2526/3M-Pascal/UD/huffman/heap-impl.md",
     "as2627/itt-pascal/5E/INF/UD/progettazione-db/esame2025.md",
     "as2627/itt-pascal/5E/GPOI/index.md",
