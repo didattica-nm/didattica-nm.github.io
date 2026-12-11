@@ -42,8 +42,6 @@ Aggiungi `class="periodo"` a periodi e date, `class="ruolo"` ai ruoli.
 
 Nella lingua straniera, presenta i livelli con questa tabella (cambia i valori con i tuoi).
 
-html
-
 ```html
 <table>
   <thead>
@@ -75,8 +73,6 @@ html
 ### 06. La tabella nutrizionale
 
 Aggiungi questa tabella in fondo alla ricetta.
-
-html
 
 ```html
 <table>
