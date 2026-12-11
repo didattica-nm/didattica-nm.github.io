@@ -1,4 +1,4 @@
-# Esercizi di CSS
+# Esercizi di CSS / parte 1
 
 ## Consegna generale
 
@@ -6,7 +6,7 @@
 2. Copia in `index.html` il modello qui sotto e inserisci nel `body` l'HTML di ogni esercizio.
 3. Scrivi le regole in `style.css`, salva e ricarica la pagina nel browser.
 
-> L'utilizzo di `Visual Studio Code` come ambiente di sviluppo, munito dell'estensione di `Live Server` e con l'opzione di salvataggio automatico abilitata velocizza lo sviluppo - risparmiando il salvataggio continuo delle modifiche. 
+Hint: L'utilizzo di `Visual Studio Code` come ambiente di sviluppo, munito dell'estensione di `Live Server` e con l'opzione di salvataggio automatico abilitata velocizza lo sviluppo - risparmiando il salvataggio continuo delle modifiche. 
 
 ```html
 <!DOCTYPE html>
@@ -25,7 +25,7 @@
 ---
 ## Testo
 
-### 01. Il peso del carattere (font-weight)
+### E#01. Il peso del carattere (font-weight)
 
 ```html
 <h1>La mia ricetta preferita</h1>
@@ -38,7 +38,7 @@
 
 Per vedere il peso 300 serve un font che lo includa: se non noti differenze, è normale.
 
-### 02. Il corsivo (font-style)
+### E#02. Il corsivo (font-style)
 
 ```html
 <p class="citazione">La semplicità è la chiave.</p>
@@ -48,7 +48,7 @@ Per vedere il peso 300 serve un font che lo includa: se non noti differenze, è 
 - Metti `.citazione` in corsivo.
 - Togli il corsivo predefinito al tag `em`.
 
-### 03. Maiuscole e minuscole (text-transform)
+### E#03. Maiuscole e minuscole (text-transform)
 
 ```html
 <h2>offerte della settimana</h2>
@@ -58,7 +58,7 @@ Per vedere il peso 300 serve un font che lo includa: se non noti differenze, è 
 
 Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le iniziali maiuscole e l'email tutta minuscola.
 
-### 04. I colori (color)
+### E#04. I colori (color)
 
 ```html
 <h1>Semaforo</h1>
@@ -71,7 +71,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Colora `.giallo` con un codice esadecimale.
 - Colora `.verde` con `rgb()`.
 
-### 05. Sottolineature (text-decoration)
+### E#05. Sottolineature (text-decoration)
 
 ```html
 <a href="#">Vai al sito</a>
@@ -86,7 +86,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 ---
 ## Liste e spaziature
 
-### 06. Gli elenchi (list-style)
+### E#06. Gli elenchi (list-style)
 
 ```html
 <ul class="spesa">
@@ -107,7 +107,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Numera `.passi` con lettere maiuscole.
 - Togli i punti elenco e il rientro a `.menu`.
 
-### 07. Lo spazio esterno (margin)
+### E#07. Lo spazio esterno (margin)
 
 ```html
 <div class="box">Primo</div>
@@ -118,7 +118,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Centrali orizzontalmente nella pagina.
 - Lascia 30px in verticale tra l'uno e l'altro.
 
-### 08. Lo spazio interno (padding)
+### E#08. Lo spazio interno (padding)
 
 ```html
 <button>Iscriviti</button>
@@ -131,7 +131,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 ---
 ## Bordi e tabelle
 
-### 09. I bordi (border)
+### E#09. I bordi (border)
 
 ```html
 <div class="a">Bordo pieno</div>
@@ -144,7 +144,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - `.c`: solo un bordo sinistro blu di 6px.
 - Aggiungi a tutti un po' di padding e margin.
 
-### 10. La prima tabella
+### E#10. La prima tabella
 
 Usa questo HTML anche per l'esercizio 11.
 
@@ -167,14 +167,14 @@ Usa questo HTML anche per l'esercizio 11.
 - Elimina il doppio bordo.
 - Aggiungi 8px di padding alle celle e rendi la tabella larga il 100%.
 
-### 11. Una tabella più leggibile
+### E#11. Una tabella più leggibile
 
 - Dai all'intestazione uno sfondo scuro e testo bianco.
 - Colora in grigio chiaro le righe pari del `tbody`.
 - Evidenzia la riga sotto il mouse.
 - Centra la colonna dei voti e metti il titolo (`caption`) in grassetto.
 
-### 12. Sfida finale: la scheda prodotto
+### E#12. Sfida finale: la scheda prodotto
 
 ```html
 <div class="card">
