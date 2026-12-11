@@ -2,13 +2,15 @@
 
 ## 00. Preparazione
 
-Warning: tutte le seguenti richieste fanno riferimento agli esercizi di HTML descritti alla corrispondente consegna, il cui link è raggiungibile [qui](e01-HTML.md)
+Warning: tutte le seguenti richieste fanno riferimento agli esercizi di HTML descritti alla corrispondente consegna, il cui link è raggiungibile [qui](e01-HTML.md).
 
-Per ciascun file `.html`,
-- Crea un file CSS per ogni pagina e collegalo nel `head`, per esempio `<link rel="stylesheet" href="chi-sono.css">`.
+- **Per ciascun file `.html`**, 
+	- crea un file CSS per ogni pagina 
+	- collegalo nel `head`, 
+		- per esempio `<link rel="stylesheet" href="chi-sono.css">`.
 - In `chi-sono.html` assegna alle sei `section` questi `id`: `intestazione`, `su-di-me`, `istruzione`, `esperienze`, `progetti`, `lingue`.
 - Aggiungi le classi indicate nei singoli esercizi.
-- Chiama `enciclopedia.html` la pagina dell'esercizio HTML 04, che non ha un nome nella consegna.
+- Chiama `enciclopedia.html` la pagina dell'esercizio HTML#04, che non ha un nome nella consegna.
 
 ## E#01 - Curriculum: chi-sono.html
 
