@@ -2,11 +2,11 @@
 
 ## Consegna generale
 
-1. **Crea una cartella diversa per ogni esercizio, chiamandola `"<COGNOME>_<NOME>_css<numero-esercizio>"`**, e inserisci in ciascuna due file: `index.html` e `style.css`.
+1. **Crea una cartella diversa per ogni esercizio, chiamandola `"<COGNOME>_<NOME>_css<numero-esercizio>"`** (*sostituisci con le informazioni corrette*), e inserisci in ciascuna due file: `index.html` e `style.css`.
 2. Copia in `index.html` il modello qui sotto e inserisci nel `body` l'HTML di ogni esercizio.
 3. Scrivi le regole in `style.css`, salva e ricarica la pagina nel browser.
 
-Hint: L'utilizzo di `Visual Studio Code` come ambiente di sviluppo, munito dell'estensione di `Live Server` e con l'opzione di salvataggio automatico abilitata velocizza lo sviluppo - risparmiando il salvataggio continuo delle modifiche. 
+> L'utilizzo di `Visual Studio Code` come ambiente di sviluppo, munito dell'estensione di `Live Server` e con l'opzione di salvataggio automatico abilitata velocizza lo sviluppo - risparmiando il salvataggio continuo delle modifiche. 
 
 ```html
 <!DOCTYPE html>
@@ -21,6 +21,8 @@ Hint: L'utilizzo di `Visual Studio Code` come ambiente di sviluppo, munito dell'
 </body>
 </html>
 ```
+
+> Consegnare una cartella `zip` contenente tutte le cartelle degli esercizi svolti.
 
 ---
 ## Testo

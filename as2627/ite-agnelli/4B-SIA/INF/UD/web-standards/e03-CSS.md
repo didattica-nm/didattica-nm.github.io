@@ -12,6 +12,12 @@ Warning: tutte le seguenti richieste fanno riferimento agli esercizi di HTML des
 - Aggiungi le classi indicate nei singoli esercizi.
 - Chiama `enciclopedia.html` la pagina dell'esercizio HTML#04, che non ha un nome nella consegna.
 
+### Per la consegna
+
+**Crea una cartella diversa per ogni esercizio, chiamandola `<COGNOME>_<NOME>_css<numero-esercizio>"`** (*sostituisci con le informazioni corrette*). 
+
+> Consegnare una cartella `zip` contenente tutte le cartelle degli esercizi svolti.
+
 ## E#01 - Curriculum: chi-sono.html
 
 ### 01. L'intestazione
