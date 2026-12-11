@@ -1,6 +1,6 @@
 # Esercizi di CSS
 
-## Come usare la scheda
+## Consegna generale
 
 1. **Crea una cartella diversa per ogni esercizio, chiamandola `"<COGNOME>_<NOME>_css<numero-esercizio>"`**, e inserisci in ciascuna due file: `index.html` e `style.css`.
 2. Copia in `index.html` il modello qui sotto e inserisci nel `body` l'HTML di ogni esercizio.
@@ -20,9 +20,10 @@
 </html>
 ```
 
+---
 ## Testo
 
-### 1. Il peso del carattere (font-weight)
+### 01. Il peso del carattere (font-weight)
 
 ```html
 <h1>La mia ricetta preferita</h1>
@@ -35,7 +36,7 @@
 
 Per vedere il peso 300 serve un font che lo includa: se non noti differenze, è normale.
 
-### 2. Il corsivo (font-style)
+### 02. Il corsivo (font-style)
 
 ```html
 <p class="citazione">La semplicità è la chiave.</p>
@@ -45,7 +46,7 @@ Per vedere il peso 300 serve un font che lo includa: se non noti differenze, è 
 - Metti `.citazione` in corsivo.
 - Togli il corsivo predefinito al tag `em`.
 
-### 3. Maiuscole e minuscole (text-transform)
+### 03. Maiuscole e minuscole (text-transform)
 
 ```html
 <h2>offerte della settimana</h2>
@@ -55,7 +56,7 @@ Per vedere il peso 300 serve un font che lo includa: se non noti differenze, è 
 
 Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le iniziali maiuscole e l'email tutta minuscola.
 
-### 4. I colori (color)
+### 04. I colori (color)
 
 ```html
 <h1>Semaforo</h1>
@@ -68,7 +69,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Colora `.giallo` con un codice esadecimale.
 - Colora `.verde` con `rgb()`.
 
-### 5. Sottolineature (text-decoration)
+### 05. Sottolineature (text-decoration)
 
 ```html
 <a href="#">Vai al sito</a>
@@ -80,9 +81,10 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Barra il prezzo vecchio.
 - Sottolinea il prezzo nuovo con una linea ondulata verde.
 
+---
 ## Liste e spaziature
 
-### 6. Gli elenchi (list-style)
+### 06. Gli elenchi (list-style)
 
 ```html
 <ul class="spesa">
@@ -103,7 +105,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Numera `.passi` con lettere maiuscole.
 - Togli i punti elenco e il rientro a `.menu`.
 
-### 7. Lo spazio esterno (margin)
+### 07. Lo spazio esterno (margin)
 
 ```html
 <div class="box">Primo</div>
@@ -114,7 +116,7 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Centrali orizzontalmente nella pagina.
 - Lascia 30px in verticale tra l'uno e l'altro.
 
-### 8. Lo spazio interno (padding)
+### 08. Lo spazio interno (padding)
 
 ```html
 <button>Iscriviti</button>
@@ -124,9 +126,10 @@ Senza modificare l'HTML, mostra il titolo tutto maiuscolo, il nome con le inizia
 - Dai al bottone 10px sopra e sotto, 24px ai lati.
 - Dai ad `.avviso` uno sfondo chiaro e 20px su tutti i lati, tranne 40px a sinistra.
 
+---
 ## Bordi e tabelle
 
-### 9. I bordi (border)
+### 09. I bordi (border)
 
 ```html
 <div class="a">Bordo pieno</div>
