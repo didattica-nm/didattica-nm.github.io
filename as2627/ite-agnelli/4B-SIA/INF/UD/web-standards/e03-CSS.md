@@ -16,7 +16,7 @@ Warning: tutte le seguenti richieste fanno riferimento agli esercizi di HTML des
 
 **Crea una cartella diversa per ogni esercizio, chiamandola `<COGNOME>_<NOME>_css<numero-esercizio>"`** (*sostituisci con le informazioni corrette*). 
 
-> Consegnare una cartella `zip` contenente tutte le cartelle degli esercizi svolti.
+Warning: Consegnare una cartella `zip` contenente tutte le cartelle degli esercizi svolti.
 
 ## E#01 - Curriculum: chi-sono.html
 
